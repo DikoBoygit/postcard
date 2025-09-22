@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Для тебя!</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="image-box">
+        <img src="image1.jpg" alt="Картинка 1" class="small-square-image">
+        <img src="image2.jpg" alt="Картинка 2" class="small-square-image">
+        <img src="image3.jpg" alt="Картинка 3" class="small-square-image">
+    </div>
+    
+    <div class="screen active" id="screen1">
+        <div class="card">
+            <h1>Сюрприз для тебя!</h1>
+            <p>(⁄ ⁄>⁄ ▽ ⁄<⁄ ⁄)</p>
+            <button id="nextBtn">Нажми меня!</button>
+        </div>
+    </div>
+
+    <div class="screen" id="screen2">
+        <div class="card">
+            <h2>Хочешь открыть?</h2>
+            <button id="openBtn">Открыть</button>
+            <button id="noBtn">Нет :(</button>
+        </div>
+    </div>
+    
+<div class="screen" id="screen3">
+    <div class="card">
+        <h2>Мое сообщение для тебя:</h2>
+        <p>
+            Жаным, поздравляю тебя с нашей годовщиной! 
+            Спасибо тебе, за эти прекрасные дни проведенные с тобой. 
+            Достигай своих целей и желаний! 
+            Люблю тебя, мой айболитик 💗
+        </p>
+        <button id="startOverBtn" class="bottom-button">Начать заново</button>
+    </div>
+</div>
+
+    <div class="screen" id="screen_challenge_clicker">
+        <div class="card">
+            <h2>Наказание!</h2>
+            <p>Нажми на кнопку 50 раз за 10 секунд, чтобы продолжить.</p>
+            <button id="clickerBtn">Кликай!</button>
+            <div class="stats">
+                <div>Клики: <span id="clickCount">0</span></div>
+                <div>Время: <span id="clickTimer">10</span></div>
+            </div>
+            <p id="clickerResult"></p>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>

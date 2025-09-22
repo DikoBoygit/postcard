@@ -1,0 +1,107 @@
+/* --- ОСНОВНЫЕ СТИЛИ --- */
+body {
+    background-color: #ffe8f0; 
+    background-size: cover;
+    background-position: center;
+    font-family: 'Courier New', Courier, monospace; 
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    margin: 0;
+    text-align: center;
+    position: relative; 
+    overflow: hidden; 
+}
+
+.card {
+    background-color: rgba(255, 255, 255, 0.9); 
+    padding: 30px 40px;
+    border-radius: 15px;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.2);
+    border: 2px dashed #ffb6c1;
+    max-width: 500px;
+    backdrop-filter: blur(5px);
+    z-index: 10;
+    
+    /* ИЗМЕНЕНО: Убрали постоянный отступ сверху, чтобы карточка была по центру */
+    /* margin-top: 250px; */ 
+}
+
+.screen {
+    display: none;
+}
+
+.screen.active {
+    display: block;
+}
+
+/* НОВОЕ: Класс, который будет сдвигать карточку вниз, когда появятся картинки */
+.screen.content-shifted-down .card {
+    margin-top: 250px;
+}
+
+
+/* --- СТИЛИ для верхних картинок --- */
+.image-box {
+    position: absolute;
+    top: 40px; 
+    left: 50%;
+    transform: translateX(-50%);
+    display: flex; /* ИЗМЕНЕНО: Меняем на 'none' в JS, но по умолчанию оставляем flex */
+    gap: 25px; 
+    z-index: 1;
+    display: none; /* ИЗМЕНЕНО: Скрываем картинки по умолчанию */
+}
+
+.small-square-image {
+    width: 225px;
+    height: 225px;
+    object-fit: cover;
+    border-radius: 15px;
+    border: 4px solid white;
+    box-shadow: 0 4px 8px rgba(0,0,0,0.2);
+}
+
+/* --- ОСТАЛЬНЫЕ СТИЛИ --- */
+button {
+    background-color: #ffb6c1;
+    color: white;
+    border: none;
+    padding: 10px 20px;
+    border-radius: 5px;
+    cursor: pointer;
+    font-size: 16px;
+    margin: 5px;
+}
+
+button:hover {
+    opacity: 0.8;
+}
+
+h1, h2 {
+    color: #333;
+}
+
+p {
+    font-size: 24px;
+    color: #555;
+    margin: 15px 0;
+}
+
+.bottom-button {
+    margin-top: 30px; 
+}
+
+#clickerBtn {
+    padding: 20px 40px;
+    font-size: 20px;
+    margin: 15px 0;
+    background-color: #f08080;
+}
+.stats {
+    display: flex;
+    justify-content: space-around;
+    font-size: 20px;
+    margin-top: 10px;
+}
